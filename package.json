@@ -1,0 +1,47 @@
+{
+  "name": "pi-small-tools",
+  "version": "0.1.0",
+  "description": "Pi extension to render smaller tools in the UI.",
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension"
+  ],
+  "type": "module",
+  "files": [
+    "src/**"
+  ],
+  "author": "Gabriel Sanhueza",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gsanhueza/pi-small-tools.git"
+  },
+  "homepage": "https://github.com/gsanhueza/pi-small-tools#readme",
+  "bugs": {
+    "url": "https://github.com/gsanhueza/pi-small-tools/issues"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:cov": "vitest run --coverage"
+  },
+  "prettier": {
+    "plugins": [
+      "prettier-plugin-organize-imports"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.10.0",
+    "@earendil-works/pi-tui": ">=1.10.0"
+  },
+  "devDependencies": {
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "vitest": "^5.1.2",
+    "@vitest/coverage-v8": "^5.1.2"
+  }
+}
